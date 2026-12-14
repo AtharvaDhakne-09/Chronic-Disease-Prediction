@@ -1,0 +1,61 @@
+feature,mean_abs_shap
+anylim,0.43641
+povlev,0.27253
+age,0.25953
+marital_group_Married,0.10758
+educyr,0.09557
+n_total_chronic_physical,0.07829
+log_faminc,0.06484
+had_phys_er_cond,0.05203
+ccsr_sleep_disorder,0.05193
+n_priority_chronic,0.03756
+dx_stroke,0.03747
+sys_respiratory,0.03191
+dx_angina,0.02413
+ccsr_osteoarthritis,0.01989
+insurance_group_Public Only,0.01615
+ccsr_nonpriority_chronic_count,0.01574
+marital_group_Widowed/Divorced/Separated,0.01297
+marital_group_Never Married,0.01112
+ccsr_spondylopathy,0.01081
+dx_arthritis,0.00986
+insurance_group_Any Private,0.00938
+dx_diabetes,0.00899
+racethx_label_Non-Hispanic Other/Multiple,0.0086
+racethx_label_Non-Hispanic White,0.00798
+income_group_High Income (>=400% FPL),0.00787
+ccsr_gerd_esophageal,0.00748
+sys_cardiovascular,0.00744
+education_level_High School / GED,0.00737
+is_female,0.00688
+ccsr_msk_pain,0.00679
+racethx_label_Non-Hispanic Asian,0.00598
+dx_chronic_bronchitis,0.00483
+income_group_Low Income (125-199% FPL),0.00452
+employment_status_Employed,0.0042
+sys_metabolic,0.00342
+racethx_label_Non-Hispanic Black,0.00341
+sys_cancer,0.00303
+education_level_Graduate Degree,0.00294
+dx_hypertension,0.00279
+employment_status_Not Employed,0.00271
+dx_cancer,0.0026
+education_level_Bachelor's / Other Degree,0.0023
+ccsr_copd,0.00229
+income_group_Near Poor (100-124% FPL),0.00221
+survey_year,0.00213
+dx_high_cholesterol,0.00209
+income_group_Poor (<100% FPL),0.00199
+dx_coronary_heart_disease,0.0019
+had_phys_inpatient_cond,0.00185
+racethx_label_Hispanic,0.00164
+income_group_Middle Income (200-399% FPL),0.00149
+dx_asthma,0.00114
+dx_heart_attack,0.0011
+dx_emphysema,0.00083
+education_level_Less than High School,0.00055
+ccsr_thyroid,0.00052
+sys_musculoskeletal,0.00041
+ccsr_migraine_headache,0.00024
+insurance_group_Uninsured,0.00016
+ccsr_ckd,0.0

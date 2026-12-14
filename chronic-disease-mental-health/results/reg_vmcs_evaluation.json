@@ -1,0 +1,27 @@
+{
+  "best_model": "xgboost_regressor",
+  "target": "vmcs",
+  "metrics": {
+    "linear_ridge": {
+      "cv_r2": 0.1306,
+      "test_mae": 6.929,
+      "test_mse": 79.4204,
+      "test_rmse": 8.9118,
+      "test_r2": 0.1147
+    },
+    "random_forest_regressor": {
+      "cv_r2": 0.152,
+      "test_mae": 6.765,
+      "test_mse": 76.7714,
+      "test_rmse": 8.7619,
+      "test_r2": 0.1443
+    },
+    "xgboost_regressor": {
+      "cv_r2": 0.1586,
+      "test_mae": 6.7674,
+      "test_mse": 76.434,
+      "test_rmse": 8.7427,
+      "test_r2": 0.148
+    }
+  }
+}

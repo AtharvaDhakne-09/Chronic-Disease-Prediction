@@ -1,0 +1,3 @@
+,n,k6_mean,k6_sd,k6_mod_rate,k6_spd_rate,phq2_dep_rate,mnhlth_fp_rate,vmcs_mean
+No Priority Chronic (0),3100,3.0832,3.9145,0.249,0.0361,0.0652,0.0666,51.8147
+Any Priority Chronic (1+),7042,3.5045,4.2679,0.2732,0.0523,0.0995,0.1256,51.0351

@@ -1,0 +1,117 @@
+{
+  "study_design_note": "MEPS HC-257 Panel 28 is a 2-year longitudinal cohort (2023 Round 2 to 2024 Round 4), NOT an 8- or 9-year follow-up.",
+  "paired_adults_total_n": 7014,
+  "overall_paired_tests": {
+    "k6sum": {
+      "n_pairs": 4023,
+      "mean_2023": 3.1573,
+      "sd_2023": 4.0101,
+      "mean_2024": 3.3816,
+      "sd_2024": 4.0644,
+      "mean_change_2024_minus_2023": 0.2242,
+      "sd_change": 3.152,
+      "paired_t_stat": 4.5118,
+      "paired_t_p": 6.610811294269285e-06,
+      "wilcoxon_p": 1.3769864881467214e-06
+    },
+    "phq2": {
+      "n_pairs": 4012,
+      "mean_2023": 0.6742,
+      "sd_2023": 1.2418,
+      "mean_2024": 0.6962,
+      "sd_2024": 1.2519,
+      "mean_change_2024_minus_2023": 0.0219,
+      "sd_change": 1.0878,
+      "paired_t_stat": 1.2772,
+      "paired_t_p": 0.20160290485588642,
+      "wilcoxon_p": 0.1683821617072493
+    },
+    "vmcs": {
+      "n_pairs": 4196,
+      "mean_2023": 51.4763,
+      "sd_2023": 9.1657,
+      "mean_2024": 51.328,
+      "sd_2024": 9.1101,
+      "mean_change_2024_minus_2023": -0.1484,
+      "sd_change": 7.5807,
+      "paired_t_stat": -1.2677,
+      "paired_t_p": 0.2049740235689848,
+      "wilcoxon_p": 0.34937007144194077
+    },
+    "mnhlth": {
+      "n_pairs": 7000,
+      "mean_2023": 2.275,
+      "sd_2023": 1.0077,
+      "mean_2024": 2.3259,
+      "sd_2024": 1.0083,
+      "mean_change_2024_minus_2023": 0.0509,
+      "sd_change": 0.9046,
+      "paired_t_stat": 4.7035,
+      "paired_t_p": 2.606395686826128e-06,
+      "wilcoxon_p": 1.2826314900075802e-06
+    },
+    "mcnemar_k6_ge5": {
+      "n_pairs": 4023,
+      "rate_2023": 0.2416,
+      "rate_2024": 0.2652,
+      "persisted_neg_00": 2673,
+      "worsened_01": 378,
+      "improved_10": 283,
+      "persisted_pos_11": 689,
+      "mcnemar_stat": 13.3676,
+      "mcnemar_p": 0.00025600536678133275
+    },
+    "mcnemar_phq2_ge3": {
+      "n_pairs": 4012,
+      "rate_2023": 0.081,
+      "rate_2024": 0.0855,
+      "persisted_neg_00": 3512,
+      "worsened_01": 175,
+      "improved_10": 157,
+      "persisted_pos_11": 168,
+      "mcnemar_stat": 0.8705,
+      "mcnemar_p": 0.3508219252388265
+    },
+    "mcnemar_mnhlth_ge4": {
+      "n_pairs": 7000,
+      "rate_2023": 0.109,
+      "rate_2024": 0.1157,
+      "persisted_neg_00": 5814,
+      "worsened_01": 423,
+      "improved_10": 376,
+      "persisted_pos_11": 387,
+      "mcnemar_stat": 2.6483,
+      "mcnemar_p": 0.10366002135886226
+    }
+  },
+  "delta_k6_across_chronic_tiers_anova_p": 0.5330488988638062,
+  "delta_k6_across_chronic_tiers_kruskal_p": 0.4286492337918347,
+  "change_score_ols_r2": 0.1623,
+  "change_score_ols_n_chronic_2023_beta": 0.2238,
+  "change_score_ols_n_chronic_2023_p": 2.8812461571124563e-10,
+  "gee_gaussian_k6": {
+    "year_2024_beta": 0.2984,
+    "year_2024_p": 0.0013310943559690994,
+    "has_chronic_beta": 1.3604,
+    "has_chronic_p": 3.8963306845647862e-25,
+    "interaction_year_x_chronic_beta": 0.0077,
+    "interaction_p": 0.9434972627510847
+  },
+  "gee_binomial_distress_or": {
+    "year_2024_or": 1.1526,
+    "year_2024_p": 0.03526943832677705,
+    "has_chronic_or": 1.8467,
+    "has_chronic_p": 1.6125194423360786e-13,
+    "interaction_or": 1.0436,
+    "interaction_p": 0.5823189584423201
+  },
+  "lmm_k6": {
+    "n_obs": 10026,
+    "year_2024_beta": 0.2593,
+    "year_2024_p": 0.00022529035600256085,
+    "n_priority_chronic_beta": 0.5732,
+    "n_priority_chronic_p": 6.0622917106928804e-55,
+    "interaction_beta": 0.0335,
+    "interaction_p": 0.22190407134079437
+  }
+}

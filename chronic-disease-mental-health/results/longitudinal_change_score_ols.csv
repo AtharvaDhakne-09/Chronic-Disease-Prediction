@@ -1,0 +1,15 @@
+term,coef,se,p_value
+Intercept,2.1642,0.2157,0.0
+C(sex_label)[T.Male],-0.0793,0.0922,0.389986
+C(education_level_2023)[T.Graduate Degree],-0.0128,0.1079,0.905589
+C(education_level_2023)[T.High School / GED],0.0839,0.11,0.445859
+C(education_level_2023)[T.Less than High School],-0.0366,0.2175,0.8665
+C(employment_status_2023)[T.Not Employed],0.082,0.1176,0.485951
+C(income_group_2023)[T.Low Income (125-199% FPL)],0.3612,0.1708,0.034491
+C(income_group_2023)[T.Middle Income (200-399% FPL)],0.1485,0.1103,0.178466
+C(income_group_2023)[T.Near Poor (100-124% FPL)],0.1465,0.303,0.62889
+C(income_group_2023)[T.Poor (<100% FPL)],0.5263,0.1947,0.006871
+k6sum_2023,-0.3338,0.0188,0.0
+n_priority_chronic_2023,0.2238,0.0355,0.0
+delta_n_priority_chronic,0.0877,0.4325,0.839411
+age_2023,-0.0269,0.0038,0.0

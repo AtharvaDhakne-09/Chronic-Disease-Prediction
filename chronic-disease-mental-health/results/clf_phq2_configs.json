@@ -1,0 +1,38 @@
+{
+  "target": "target_phq2_depression",
+  "train_rows": 8096,
+  "test_rows": 2026,
+  "train_unique_participants": 4888,
+  "test_unique_participants": 1222,
+  "train_positive_rate": 0.0907,
+  "test_positive_rate": 0.0849,
+  "models": {
+    "logistic_regression": {
+      "best_params": {
+        "model__C": 0.01,
+        "model__class_weight": null
+      },
+      "best_cv_roc_auc": 0.748
+    },
+    "random_forest": {
+      "best_params": {
+        "model__class_weight": null,
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 25,
+        "model__n_estimators": 250
+      },
+      "best_cv_roc_auc": 0.7477
+    },
+    "xgboost": {
+      "best_params": {
+        "model__colsample_bytree": 0.8,
+        "model__learning_rate": 0.03,
+        "model__max_depth": 3,
+        "model__n_estimators": 150,
+        "model__scale_pos_weight": 1.0,
+        "model__subsample": 0.8
+      },
+      "best_cv_roc_auc": 0.7497
+    }
+  }
+}

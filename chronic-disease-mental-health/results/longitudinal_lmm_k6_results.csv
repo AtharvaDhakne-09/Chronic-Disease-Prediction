@@ -1,0 +1,15 @@
+term,lmm_beta,lmm_se,lmm_p_value
+Intercept,5.2857,0.1917,0.0
+C(education_level)[T.Graduate Degree],-0.0504,0.1486,0.734637
+C(education_level)[T.High School / GED],-0.0624,0.1179,0.596461
+C(education_level)[T.Less than High School],-0.2445,0.176,0.164743
+C(employment_status)[T.Not Employed],0.5453,0.1059,0.0
+C(income_group)[T.Low Income (125-199% FPL)],0.5618,0.1297,1.5e-05
+C(income_group)[T.Middle Income (200-399% FPL)],0.2278,0.0942,0.01557
+C(income_group)[T.Near Poor (100-124% FPL)],0.5108,0.1884,0.006699
+C(income_group)[T.Poor (<100% FPL)],0.9534,0.1396,0.0
+year_2024,0.2593,0.0703,0.000225
+n_priority_chronic,0.5732,0.0367,0.0
+year_2024:n_priority_chronic,0.0335,0.0274,0.221904
+age,-0.0686,0.0034,0.0
+is_female,0.348,0.0976,0.000364

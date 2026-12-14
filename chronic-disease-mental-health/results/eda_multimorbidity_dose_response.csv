@@ -1,0 +1,5 @@
+chronic_burden_group,n,k6_mean,k6_mod_rate,k6_spd_rate,phq2_dep_rate,mnhlth_fp_rate,vmcs_mean
+0 Conditions,3100,3.0832,0.249,0.0361,0.0652,0.0666,51.8147
+1 Condition,2155,3.1684,0.2585,0.0339,0.0703,0.0956,51.4021
+2 Conditions,1754,3.2098,0.244,0.045,0.0783,0.0953,51.471
+3+ Conditions,3133,3.9007,0.2997,0.0689,0.1316,0.1632,50.5385

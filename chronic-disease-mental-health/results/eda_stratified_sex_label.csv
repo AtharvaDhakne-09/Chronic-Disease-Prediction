@@ -1,0 +1,5 @@
+sex_label,has_any_priority_chronic,n,k6_mean,k6_mod_rate,phq2_dep_rate,vmcs_mean
+Female,0.0,1698,3.2797,0.2609,0.0751,51.0489
+Female,1.0,3832,3.6968,0.2931,0.1074,50.493
+Male,0.0,1402,2.8452,0.2347,0.0532,52.7423
+Male,1.0,3210,3.2751,0.2495,0.0899,51.6822

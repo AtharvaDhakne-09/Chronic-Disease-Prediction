@@ -1,0 +1,33 @@
+{
+  "target": "vmcs",
+  "train_rows": 8322,
+  "test_rows": 2075,
+  "train_unique_participants": 4960,
+  "test_unique_participants": 1241,
+  "models": {
+    "linear_ridge": {
+      "best_params": {
+        "model__alpha": 100.0
+      },
+      "best_cv_r2": 0.1306
+    },
+    "random_forest_regressor": {
+      "best_params": {
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 10,
+        "model__n_estimators": 250
+      },
+      "best_cv_r2": 0.152
+    },
+    "xgboost_regressor": {
+      "best_params": {
+        "model__colsample_bytree": 0.8,
+        "model__learning_rate": 0.03,
+        "model__max_depth": 3,
+        "model__n_estimators": 300,
+        "model__subsample": 0.8
+      },
+      "best_cv_r2": 0.1586
+    }
+  }
+}

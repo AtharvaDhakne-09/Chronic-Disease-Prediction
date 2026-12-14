@@ -1,0 +1,9 @@
+education_level,has_any_priority_chronic,n,k6_mean,k6_mod_rate,phq2_dep_rate,vmcs_mean
+Bachelor's / Other Degree,0.0,1009,3.2121,0.2616,0.0549,51.2233
+Bachelor's / Other Degree,1.0,2305,3.246,0.2529,0.0696,51.4618
+Graduate Degree,0.0,504,2.9504,0.2302,0.038,51.875
+Graduate Degree,1.0,1159,2.7524,0.1959,0.0426,52.4305
+High School / GED,0.0,1180,3.2161,0.2576,0.0802,51.9363
+High School / GED,1.0,2836,3.7539,0.2969,0.1258,50.5839
+Less than High School,0.0,388,2.5515,0.2139,0.0851,52.8357
+Less than High School,1.0,720,4.4972,0.3653,0.1803,49.3361

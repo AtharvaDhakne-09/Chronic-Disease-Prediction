@@ -1,0 +1,214 @@
+{
+  "best_model": "xgboost",
+  "tree_shap_model": "xgboost",
+  "metrics": {
+    "logistic_regression": {
+      "cv_roc_auc": 0.7163,
+      "test_roc_auc": 0.6764,
+      "test_pr_auc": 0.4472,
+      "default_thresh_0.5": {
+        "accuracy": 0.6267,
+        "precision": 0.3497,
+        "recall": 0.5909,
+        "f1": 0.4394,
+        "confusion_matrix": [
+          [
+            982,
+            556
+          ],
+          [
+            207,
+            299
+          ]
+        ]
+      },
+      "f1_tuned_threshold": {
+        "threshold": 0.4403,
+        "accuracy": 0.5837,
+        "precision": 0.3368,
+        "recall": 0.7036,
+        "f1": 0.4555,
+        "confusion_matrix": [
+          [
+            837,
+            701
+          ],
+          [
+            150,
+            356
+          ]
+        ]
+      }
+    },
+    "random_forest": {
+      "cv_roc_auc": 0.7286,
+      "test_roc_auc": 0.6979,
+      "test_pr_auc": 0.4585,
+      "default_thresh_0.5": {
+        "accuracy": 0.6781,
+        "precision": 0.395,
+        "recall": 0.5652,
+        "f1": 0.465,
+        "confusion_matrix": [
+          [
+            1100,
+            438
+          ],
+          [
+            220,
+            286
+          ]
+        ]
+      },
+      "f1_tuned_threshold": {
+        "threshold": 0.4736,
+        "accuracy": 0.6424,
+        "precision": 0.3687,
+        "recall": 0.6245,
+        "f1": 0.4637,
+        "confusion_matrix": [
+          [
+            997,
+            541
+          ],
+          [
+            190,
+            316
+          ]
+        ]
+      }
+    },
+    "xgboost": {
+      "cv_roc_auc": 0.7321,
+      "test_roc_auc": 0.7016,
+      "test_pr_auc": 0.4662,
+      "default_thresh_0.5": {
+        "accuracy": 0.6453,
+        "precision": 0.3725,
+        "recall": 0.6324,
+        "f1": 0.4689,
+        "confusion_matrix": [
+          [
+            999,
+            539
+          ],
+          [
+            186,
+            320
+          ]
+        ]
+      },
+      "f1_tuned_threshold": {
+        "threshold": 0.4617,
+        "accuracy": 0.613,
+        "precision": 0.355,
+        "recall": 0.6897,
+        "f1": 0.4688,
+        "confusion_matrix": [
+          [
+            904,
+            634
+          ],
+          [
+            157,
+            349
+          ]
+        ]
+      }
+    }
+  },
+  "top_10_shap_features": [
+    {
+      "feature": "age",
+      "mean_abs_shap": 0.6075599789619446
+    },
+    {
+      "feature": "anylim",
+      "mean_abs_shap": 0.3646700084209442
+    },
+    {
+      "feature": "n_total_chronic_physical",
+      "mean_abs_shap": 0.157260000705719
+    },
+    {
+      "feature": "povlev",
+      "mean_abs_shap": 0.13982999324798584
+    },
+    {
+      "feature": "marital_group_Married",
+      "mean_abs_shap": 0.0818599984049797
+    },
+    {
+      "feature": "survey_year",
+      "mean_abs_shap": 0.07135999947786331
+    },
+    {
+      "feature": "log_faminc",
+      "mean_abs_shap": 0.06355000287294388
+    },
+    {
+      "feature": "is_female",
+      "mean_abs_shap": 0.061719998717308044
+    },
+    {
+      "feature": "educyr",
+      "mean_abs_shap": 0.059209998697042465
+    },
+    {
+      "feature": "ccsr_sleep_disorder",
+      "mean_abs_shap": 0.05462000146508217
+    }
+  ],
+  "top_10_perm_features": [
+    {
+      "feature": "age",
+      "perm_importance_mean": 0.09812,
+      "perm_importance_std": 0.00834
+    },
+    {
+      "feature": "anylim",
+      "perm_importance_mean": 0.04895,
+      "perm_importance_std": 0.00576
+    },
+    {
+      "feature": "povlev",
+      "perm_importance_mean": 0.01614,
+      "perm_importance_std": 0.00505
+    },
+    {
+      "feature": "n_total_chronic_physical",
+      "perm_importance_mean": 0.00755,
+      "perm_importance_std": 0.00295
+    },
+    {
+      "feature": "racethx_label",
+      "perm_importance_mean": 0.00675,
+      "perm_importance_std": 0.00129
+    },
+    {
+      "feature": "marital_group",
+      "perm_importance_mean": 0.00667,
+      "perm_importance_std": 0.00259
+    },
+    {
+      "feature": "log_faminc",
+      "perm_importance_mean": 0.00528,
+      "perm_importance_std": 0.00151
+    },
+    {
+      "feature": "survey_year",
+      "perm_importance_mean": 0.00344,
+      "perm_importance_std": 0.0009
+    },
+    {
+      "feature": "ccsr_sleep_disorder",
+      "perm_importance_mean": 0.00343,
+      "perm_importance_std": 0.00172
+    },
+    {
+      "feature": "had_phys_er_cond",
+      "perm_importance_mean": 0.00334,
+      "perm_importance_std": 0.00094
+    }
+  ]
+}

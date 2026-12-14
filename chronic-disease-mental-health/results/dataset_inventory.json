@@ -1,0 +1,348 @@
+{
+  "files": {
+    "hc249": {
+      "filename": "h249.xlsx",
+      "sheet": "H249",
+      "description": "2023 Medical Conditions File",
+      "rows": 63656,
+      "columns": 29,
+      "unique_dupersid": 13490,
+      "duplicate_rows": 0,
+      "key_variables_coverage": {
+        "DUPERSID": {
+          "dtype": "object",
+          "valid_n": 63656,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        },
+        "CONDIDX": {
+          "dtype": "int64",
+          "valid_n": 63656,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        },
+        "ICD10CDX": {
+          "dtype": "object",
+          "valid_n": 56099,
+          "missing_or_sentinel_n": 7557,
+          "valid_pct": 88.13
+        },
+        "CCSR1X": {
+          "dtype": "object",
+          "valid_n": 63260,
+          "missing_or_sentinel_n": 396,
+          "valid_pct": 99.38
+        },
+        "CCSR2X": {
+          "dtype": "object",
+          "valid_n": 5331,
+          "missing_or_sentinel_n": 58325,
+          "valid_pct": 8.37
+        },
+        "PANEL": {
+          "dtype": "int64",
+          "valid_n": 63656,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        }
+      }
+    },
+    "hc255": {
+      "filename": "H255.xlsx",
+      "sheet": "H255",
+      "description": "2024 Medical Conditions File",
+      "rows": 67705,
+      "columns": 29,
+      "unique_dupersid": 13728,
+      "duplicate_rows": 0,
+      "key_variables_coverage": {
+        "DUPERSID": {
+          "dtype": "object",
+          "valid_n": 67705,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        },
+        "CONDIDX": {
+          "dtype": "int64",
+          "valid_n": 67705,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        },
+        "ICD10CDX": {
+          "dtype": "object",
+          "valid_n": 60074,
+          "missing_or_sentinel_n": 7631,
+          "valid_pct": 88.73
+        },
+        "CCSR1X": {
+          "dtype": "object",
+          "valid_n": 67325,
+          "missing_or_sentinel_n": 380,
+          "valid_pct": 99.44
+        },
+        "CCSR2X": {
+          "dtype": "object",
+          "valid_n": 5587,
+          "missing_or_sentinel_n": 62118,
+          "valid_pct": 8.25
+        },
+        "PANEL": {
+          "dtype": "int64",
+          "valid_n": 67705,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        }
+      }
+    },
+    "hc257": {
+      "filename": "h257.xlsx",
+      "sheet": "H257",
+      "description": "2023-2024 Longitudinal Panel 28 File",
+      "rows": 8872,
+      "columns": 2837,
+      "unique_dupersid": 8872,
+      "duplicate_rows": 0,
+      "key_variables_coverage": {
+        "AGEY1X": {
+          "dtype": "int64",
+          "valid_n": 8740,
+          "missing_or_sentinel_n": 132,
+          "valid_pct": 98.51
+        },
+        "AGEY2X": {
+          "dtype": "int64",
+          "valid_n": 8699,
+          "missing_or_sentinel_n": 173,
+          "valid_pct": 98.05
+        },
+        "SEX": {
+          "dtype": "int64",
+          "valid_n": 8872,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        },
+        "RACETHX": {
+          "dtype": "int64",
+          "valid_n": 8872,
+          "missing_or_sentinel_n": 0,
+          "valid_pct": 100.0
+        },
+        "EDUCYR": {
+          "dtype": "int64",
+          "valid_n": 8302,
+          "missing_or_sentinel_n": 570,
+          "valid_pct": 93.58
+        },
+        "HIDEG": {
+          "dtype": "int64",
+          "valid_n": 8803,
+          "missing_or_sentinel_n": 69,
+          "valid_pct": 99.22
+        },
+        "POVCATY1": {
+          "dtype": "int64",
+          "valid_n": 8815,
+          "missing_or_sentinel_n": 57,
+          "valid_pct": 99.36
+        },
+        "POVCATY2": {
+          "dtype": "int64",
+          "valid_n": 8766,
+          "missing_or_sentinel_n": 106,
+          "valid_pct": 98.81
+        },
+        "EMPST1": {
+          "dtype": "int64",
+          "valid_n": 7153,
+          "missing_or_sentinel_n": 1719,
+          "valid_pct": 80.62
+        },
+        "EMPST4": {
+          "dtype": "int64",
+          "valid_n": 7248,
+          "missing_or_sentinel_n": 1624,
+          "valid_pct": 81.7
+        },
+        "INSCOVY1": {
+          "dtype": "int64",
+          "valid_n": 8815,
+          "missing_or_sentinel_n": 57,
+          "valid_pct": 99.36
+        },
+        "INSCOVY2": {
+          "dtype": "int64",
+          "valid_n": 8766,
+          "missing_or_sentinel_n": 106,
+          "valid_pct": 98.81
+        },
+        "MNHLTH1": {
+          "dtype": "int64",
+          "valid_n": 8714,
+          "missing_or_sentinel_n": 158,
+          "valid_pct": 98.22
+        },
+        "MNHLTH2": {
+          "dtype": "int64",
+          "valid_n": 8717,
+          "missing_or_sentinel_n": 155,
+          "valid_pct": 98.25
+        },
+        "MNHLTH3": {
+          "dtype": "int64",
+          "valid_n": 8702,
+          "missing_or_sentinel_n": 170,
+          "valid_pct": 98.08
+        },
+        "MNHLTH4": {
+          "dtype": "int64",
+          "valid_n": 8690,
+          "missing_or_sentinel_n": 182,
+          "valid_pct": 97.95
+        },
+        "MNHLTH5": {
+          "dtype": "int64",
+          "valid_n": 8677,
+          "missing_or_sentinel_n": 195,
+          "valid_pct": 97.8
+        },
+        "K6SUM2": {
+          "dtype": "int64",
+          "valid_n": 4746,
+          "missing_or_sentinel_n": 4126,
+          "valid_pct": 53.49
+        },
+        "K6SUM4": {
+          "dtype": "int64",
+          "valid_n": 5396,
+          "missing_or_sentinel_n": 3476,
+          "valid_pct": 60.82
+        },
+        "PHQ22": {
+          "dtype": "int64",
+          "valid_n": 4768,
+          "missing_or_sentinel_n": 4104,
+          "valid_pct": 53.74
+        },
+        "PHQ24": {
+          "dtype": "int64",
+          "valid_n": 5354,
+          "missing_or_sentinel_n": 3518,
+          "valid_pct": 60.35
+        },
+        "VMCS2": {
+          "dtype": "float64",
+          "valid_n": 4895,
+          "missing_or_sentinel_n": 3977,
+          "valid_pct": 55.17
+        },
+        "VMCS4": {
+          "dtype": "float64",
+          "valid_n": 5502,
+          "missing_or_sentinel_n": 3370,
+          "valid_pct": 62.02
+        },
+        "HIBPDXY1": {
+          "dtype": "int64",
+          "valid_n": 7169,
+          "missing_or_sentinel_n": 1703,
+          "valid_pct": 80.8
+        },
+        "CHOLDXY1": {
+          "dtype": "int64",
+          "valid_n": 7160,
+          "missing_or_sentinel_n": 1712,
+          "valid_pct": 80.7
+        },
+        "ARTHDXY1": {
+          "dtype": "int64",
+          "valid_n": 7167,
+          "missing_or_sentinel_n": 1705,
+          "valid_pct": 80.78
+        },
+        "DIABDXY1_M18": {
+          "dtype": "int64",
+          "valid_n": 8781,
+          "missing_or_sentinel_n": 91,
+          "valid_pct": 98.97
+        },
+        "ASTHDXY1": {
+          "dtype": "int64",
+          "valid_n": 8779,
+          "missing_or_sentinel_n": 93,
+          "valid_pct": 98.95
+        },
+        "CANCERY1": {
+          "dtype": "int64",
+          "valid_n": 7171,
+          "missing_or_sentinel_n": 1701,
+          "valid_pct": 80.83
+        },
+        "CHDDXY1": {
+          "dtype": "int64",
+          "valid_n": 7169,
+          "missing_or_sentinel_n": 1703,
+          "valid_pct": 80.8
+        },
+        "STRKDXY1": {
+          "dtype": "int64",
+          "valid_n": 7171,
+          "missing_or_sentinel_n": 1701,
+          "valid_pct": 80.83
+        },
+        "MIDXY1": {
+          "dtype": "int64",
+          "valid_n": 7171,
+          "missing_or_sentinel_n": 1701,
+          "valid_pct": 80.83
+        },
+        "EMPHDXY1": {
+          "dtype": "int64",
+          "valid_n": 7171,
+          "missing_or_sentinel_n": 1701,
+          "valid_pct": 80.83
+        },
+        "CHBRON1": {
+          "dtype": "int64",
+          "valid_n": 7042,
+          "missing_or_sentinel_n": 1830,
+          "valid_pct": 79.37
+        },
+        "ANGIDXY1": {
+          "dtype": "int64",
+          "valid_n": 7168,
+          "missing_or_sentinel_n": 1704,
+          "valid_pct": 80.79
+        }
+      }
+    }
+  },
+  "overlaps": {
+    "hc249_and_hc255": 5702,
+    "hc249_and_hc257": 6568,
+    "hc255_and_hc257": 6292,
+    "all_three": 5652
+  },
+  "h257_coverage": {
+    "total_participants": 8872,
+    "panel": {
+      "28": 8872
+    },
+    "yearind_1_inscope_both_years": 8709,
+    "all5rds_1_completed_all_5_rounds": 8389,
+    "died_during_panel": 149,
+    "adults_y1_ge18": 7111,
+    "adults_y2_ge18": 7114,
+    "adults_both_years_ge18": 7014,
+    "valid_k6sum2_y1": 4746,
+    "valid_k6sum4_y2": 5396,
+    "valid_k6_both_rounds": 4023,
+    "valid_phq22_y1": 4768,
+    "valid_phq24_y2": 5354,
+    "valid_phq2_both_rounds": 4012,
+    "valid_vmcs2_y1": 4895,
+    "valid_vmcs4_y2": 5502,
+    "valid_vmcs_both_rounds": 4196,
+    "valid_mnhlth2_and_4_all_ages": 8617,
+    "valid_mnhlth2_and_4_adults": 7000
+  }
+}

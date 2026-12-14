@@ -1,0 +1,5 @@
+employment_status,has_any_priority_chronic,n,k6_mean,k6_mod_rate,phq2_dep_rate,vmcs_mean
+Employed,0.0,2364,3.1823,0.2585,0.0621,51.5906
+Employed,1.0,3535,3.1675,0.2489,0.0699,51.4038
+Not Employed,0.0,727,2.7895,0.2201,0.0762,52.4874
+Not Employed,1.0,3503,3.8421,0.2975,0.1297,50.6643

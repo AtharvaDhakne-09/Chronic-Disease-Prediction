@@ -1,0 +1,67 @@
+{
+  "saq_person_year_n": 10142,
+  "saq_unique_adults": 6119,
+  "any_chronic_vs_none_k6_mod_or": {
+    "odds_ratio": 1.134,
+    "ci_95_low": 1.029,
+    "ci_95_high": 1.249,
+    "p_value": 0.011884422765034262
+  },
+  "any_chronic_vs_none_k6_mannwhitney_p": 2.809124609168151e-07,
+  "any_chronic_vs_none_vmcs_ttest_p": 4.947241142439562e-05,
+  "n_priority_chronic_vs_k6_spearman_r": 0.0799,
+  "n_priority_chronic_vs_k6_spearman_p": 7.554990565611967e-16,
+  "top_5_adjusted_or_conditions": [
+    {
+      "condition_label": "Angina",
+      "adjusted_or": 3.214,
+      "adjusted_ci_low": 2.213,
+      "adjusted_ci_high": 4.666,
+      "adjusted_p": 8.525418008355143e-10
+    },
+    {
+      "condition_label": "COPD & Bronchiectasis",
+      "adjusted_or": 2.428,
+      "adjusted_ci_low": 1.799,
+      "adjusted_ci_high": 3.279,
+      "adjusted_p": 6.867023671614808e-09
+    },
+    {
+      "condition_label": "Sleep-Wake Disorders (e.g., Sleep Apnea)",
+      "adjusted_or": 2.155,
+      "adjusted_ci_low": 1.822,
+      "adjusted_ci_high": 2.548,
+      "adjusted_p": 2.735297215963362e-19
+    },
+    {
+      "condition_label": "Stroke",
+      "adjusted_or": 1.982,
+      "adjusted_ci_low": 1.57,
+      "adjusted_ci_high": 2.503,
+      "adjusted_p": 9.098744485619557e-09
+    },
+    {
+      "condition_label": "Emphysema",
+      "adjusted_or": 1.948,
+      "adjusted_ci_low": 1.366,
+      "adjusted_ci_high": 2.776,
+      "adjusted_p": 0.00022812249828257404
+    }
+  ],
+  "mbd_concordance_validation": {
+    "0": {
+      "n": 7878,
+      "k6_mean": 2.6309,
+      "k6_mod_rate": 0.197,
+      "phq2_dep_rate": 0.0583,
+      "vmcs_mean": 52.9961
+    },
+    "1": {
+      "n": 2264,
+      "k6_mean": 5.9678,
+      "k6_mod_rate": 0.5053,
+      "phq2_dep_rate": 0.1955,
+      "vmcs_mean": 45.2787
+    }
+  }
+}

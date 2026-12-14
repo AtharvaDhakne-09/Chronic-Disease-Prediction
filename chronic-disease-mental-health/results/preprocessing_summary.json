@@ -1,0 +1,80 @@
+{
+  "hc257_total_persons": 8872,
+  "adults_2023_n": 7111,
+  "adults_2024_n": 7114,
+  "person_year_adults_n": 14225,
+  "unique_adults_in_person_year": 7211,
+  "paired_adults_both_years_n": 7014,
+  "conditions_merge_2023": {
+    "year": 2023,
+    "raw_rows_in_h257": 30754,
+    "after_exact_dedup": 30754,
+    "unique_persons_with_any_cond": 6568,
+    "unique_persons_without_cond_records": 2304,
+    "distinct_person_ccsr_pairs": 29249
+  },
+  "conditions_merge_2024": {
+    "year": 2024,
+    "raw_rows_in_h257": 32875,
+    "after_exact_dedup": 32875,
+    "unique_persons_with_any_cond": 6292,
+    "unique_persons_without_cond_records": 2580,
+    "distinct_person_ccsr_pairs": 30982
+  },
+  "target_availability_and_imbalance": {
+    "k6_moderate_distress_ge5": {
+      "valid_n": 10142,
+      "unique_persons": 6119,
+      "positive_n": 2696,
+      "positive_rate": 0.2658
+    },
+    "k6_spd_ge13": {
+      "valid_n": 10142,
+      "positive_n": 480,
+      "positive_rate": 0.0473
+    },
+    "phq2_depression_ge3": {
+      "valid_n": 10122,
+      "unique_persons": 6110,
+      "positive_n": 906,
+      "positive_rate": 0.0895
+    },
+    "mnhlth_fair_poor_ge4": {
+      "valid_n": 14209,
+      "unique_persons": 7209,
+      "positive_n": 1613,
+      "positive_rate": 0.1135
+    },
+    "vmcs_continuous": {
+      "valid_n": 10397,
+      "mean": 51.216,
+      "std": 9.272
+    }
+  },
+  "missingness_in_person_year_adults": {
+    "age": 0,
+    "sex": 0,
+    "racethx": 0,
+    "marry": 1,
+    "hideg": 124,
+    "educyr": 120,
+    "empst": 55,
+    "faminc": 0,
+    "povcat": 0,
+    "inscov": 0,
+    "region": 0,
+    "rthlth": 16,
+    "anylim": 46,
+    "k6sum": 4083,
+    "phq2": 4103,
+    "vmcs": 3828,
+    "mnhlth": 16
+  },
+  "decisions": [
+    "Restricted cohort to adults aged >=18 because SAQ mental health scales (K6SUM, PHQ2, VMCS) and 10/12 priority chronic condition indicators apply only to ages 18+.",
+    "Converted MEPS sentinel codes (-1, -7, -8, -9, -10, -15) to NaN while preserving genuine negative business/investment values in FAMINCY2/POVLEVY2.",
+    "Treated HIDEG=8 (Under 16 Inapplicable) as NaN for adult records.",
+    "Aggregated HC-249 (2023) and HC-255 (2024) by (DUPERSID, CCSR1X) before left-joining to prevent duplicate participant rows and count distinct conditions rather than raw visit counts.",
+    "Excluded MBD* (Mental/Behavioral Disorders) CCSR codes and acute/injury/routine codes (INF*, INJ*, FAC*, PRG*, SYM*) from chronic physical disease predictors to eliminate target leakage."
+  ]
+}

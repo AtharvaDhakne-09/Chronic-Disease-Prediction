@@ -1,0 +1,15 @@
+term,gee_logit_beta,gee_odds_ratio,gee_p_value
+Intercept,-0.4178,0.6585,0.000122
+C(education_level)[T.Graduate Degree],-0.1436,0.8662,0.09829
+C(education_level)[T.High School / GED],-0.0368,0.9639,0.579968
+C(education_level)[T.Less than High School],-0.1159,0.8906,0.233994
+C(employment_status)[T.Not Employed],0.3308,1.3921,0.0
+C(income_group)[T.Low Income (125-199% FPL)],0.3779,1.4592,2e-06
+C(income_group)[T.Middle Income (200-399% FPL)],0.1773,1.194,0.003379
+C(income_group)[T.Near Poor (100-124% FPL)],0.3861,1.4712,0.000531
+C(income_group)[T.Poor (<100% FPL)],0.5328,1.7038,0.0
+year_2024,0.1421,1.1526,0.035269
+has_any_priority_chronic,0.6134,1.8467,0.0
+year_2024:has_any_priority_chronic,0.0426,1.0436,0.582319
+age,-0.028,0.9724,0.0
+is_female,0.1677,1.1825,0.002514
